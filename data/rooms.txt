@@ -1,0 +1,434 @@
+[
+  {
+    "room_id": "EN3",
+    "room_name": "EN3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EN9",
+    "room_name": "EN9",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EN2",
+    "room_name": "EN2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EN1",
+    "room_name": "EN1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EN4",
+    "room_name": "EN4",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "IT5",
+    "room_name": "IT5",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EN7",
+    "room_name": "EN7",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "AR1",
+    "room_name": "AR1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "DT1",
+    "room_name": "DT1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "CAN",
+    "room_name": "CAN",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "DT2",
+    "room_name": "DT2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "DT4",
+    "room_name": "DT4",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC5",
+    "room_name": "SC5",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "LA3",
+    "room_name": "LA3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "GG1",
+    "room_name": "GG1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EN6",
+    "room_name": "EN6",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "GG3",
+    "room_name": "GG3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "HI2",
+    "room_name": "HI2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "HI1",
+    "room_name": "HI1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "HI3",
+    "room_name": "HI3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "GG4",
+    "room_name": "GG4",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EN8",
+    "room_name": "EN8",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "LA1",
+    "room_name": "LA1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "LA2",
+    "room_name": "LA2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "IT1",
+    "room_name": "IT1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "IT3",
+    "room_name": "IT3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SS1",
+    "room_name": "SS1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EC2",
+    "room_name": "EC2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "DT8",
+    "room_name": "DT8",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EC1",
+    "room_name": "EC1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "DT7",
+    "room_name": "DT7",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "DT6",
+    "room_name": "DT6",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "IT4",
+    "room_name": "IT4",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MA2",
+    "room_name": "MA2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MU1",
+    "room_name": "MU1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MA8",
+    "room_name": "MA8",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "AR3",
+    "room_name": "AR3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "LA6",
+    "room_name": "LA6",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "PE1",
+    "room_name": "PE1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "EN3A",
+    "room_name": "EN3A",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "RE3",
+    "room_name": "RE3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "RE1",
+    "room_name": "RE1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "DR1",
+    "room_name": "DR1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC10",
+    "room_name": "SC10",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC7",
+    "room_name": "SC7",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SH",
+    "room_name": "SH",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "PE2",
+    "room_name": "PE2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MA5",
+    "room_name": "MA5",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "LA7",
+    "room_name": "LA7",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "IT2",
+    "room_name": "IT2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "LA5",
+    "room_name": "LA5",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC8",
+    "room_name": "SC8",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "DT5",
+    "room_name": "DT5",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "LA4",
+    "room_name": "LA4",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MU3",
+    "room_name": "MU3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "GG2",
+    "room_name": "GG2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "AR2",
+    "room_name": "AR2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MA6",
+    "room_name": "MA6",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC3",
+    "room_name": "SC3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC2",
+    "room_name": "SC2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC1",
+    "room_name": "SC1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC6",
+    "room_name": "SC6",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC4",
+    "room_name": "SC4",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MA4",
+    "room_name": "MA4",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MA3",
+    "room_name": "MA3",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "RE2",
+    "room_name": "RE2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MA1",
+    "room_name": "MA1",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "HALL",
+    "room_name": "HALL",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SS2",
+    "room_name": "SS2",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SFC",
+    "room_name": "SFC",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "MA7",
+    "room_name": "MA7",
+    "capacity": null,
+    "room_type": null
+  },
+  {
+    "room_id": "SC9",
+    "room_name": "SC9",
+    "capacity": null,
+    "room_type": null
+  }
+]

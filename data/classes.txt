@@ -1,0 +1,3032 @@
+[
+  {
+    "class_id": "10B2_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "11A2_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "11B5_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "12D_En",
+    "subject": "English",
+    "year_group": 12,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "9SAL_Rr",
+    "subject": "Registration",
+    "year_group": 9,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "8A3_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "9B2_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "8RWI_Ar",
+    "subject": "Art",
+    "year_group": 8,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "8BWI_Ar",
+    "subject": "Art",
+    "year_group": 8,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "8CSD_Ar",
+    "subject": "Art",
+    "year_group": 8,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "10D_Ar",
+    "subject": "Art",
+    "year_group": 10,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "8B3_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "9SAL_Pc",
+    "subject": "PSHE",
+    "year_group": 9,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "9AGR_Ar",
+    "subject": "Art",
+    "year_group": 9,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "9BNC_Ar",
+    "subject": "Art",
+    "year_group": 9,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "9BND_Ar",
+    "subject": "Art",
+    "year_group": 9,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "8SNW_Ar",
+    "subject": "Art",
+    "year_group": 8,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "12C_Ar",
+    "subject": "Art",
+    "year_group": 12,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "11ECJ_Rr",
+    "subject": "Registration",
+    "year_group": 11,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "9B3_Sc",
+    "subject": "Science",
+    "year_group": 9,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "10AS3_Bi",
+    "subject": "Biology",
+    "year_group": 10,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "12E_Bi",
+    "subject": "Biology",
+    "year_group": 12,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "8A4_Sc",
+    "subject": "Science",
+    "year_group": 8,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "9A4_Sc",
+    "subject": "Science",
+    "year_group": 9,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "10B3C_Bi",
+    "subject": "Biology",
+    "year_group": 10,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "8B3_Sc",
+    "subject": "Science",
+    "year_group": 8,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "11B2C_Bi",
+    "subject": "Biology",
+    "year_group": 11,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "11ECJ_Pc",
+    "subject": "PSHE",
+    "year_group": 11,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A4C_Bi",
+    "subject": "Biology",
+    "year_group": 11,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "10B_S3",
+    "subject": "Science Triple",
+    "year_group": 10,
+    "subject_code": "S3"
+  },
+  {
+    "class_id": "8RPA_Hi",
+    "subject": "History",
+    "year_group": 8,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "12C_Hi",
+    "subject": "History",
+    "year_group": 12,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "11C1_Hi",
+    "subject": "History",
+    "year_group": 11,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "10D_Hi",
+    "subject": "History",
+    "year_group": 10,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "9SAL_Hi",
+    "subject": "History",
+    "year_group": 9,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "8RWI_Hi",
+    "subject": "History",
+    "year_group": 8,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "8BWI_Hi",
+    "subject": "History",
+    "year_group": 8,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "10CBL_Rr",
+    "subject": "Registration",
+    "year_group": 10,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "11B2_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "10A5_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "12A_El",
+    "subject": "Electronics",
+    "year_group": 12,
+    "subject_code": "El"
+  },
+  {
+    "class_id": "10CBL_Pc",
+    "subject": "PSHE",
+    "year_group": 10,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10DBL_Rr",
+    "subject": "Registration",
+    "year_group": 10,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "12E_Sp",
+    "subject": "Spanish",
+    "year_group": 12,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "9B3_Sp",
+    "subject": "Spanish",
+    "year_group": 9,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "8(3)_Sp",
+    "subject": "Spanish",
+    "year_group": 8,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "83_Sp",
+    "subject": "Spanish",
+    "year_group": 83,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "10A2_Sp",
+    "subject": "Spanish",
+    "year_group": 10,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "10DBL_Pc",
+    "subject": "PSHE",
+    "year_group": 10,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A1_Sp",
+    "subject": "Spanish",
+    "year_group": 11,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "8CHA_Gg",
+    "subject": "Geography",
+    "year_group": 8,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "10B_Cm",
+    "subject": "Computing",
+    "year_group": 10,
+    "subject_code": "Cm"
+  },
+  {
+    "class_id": "93_It",
+    "subject": "ICT",
+    "year_group": 93,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "11B_Cm",
+    "subject": "Computing",
+    "year_group": 11,
+    "subject_code": "Cm"
+  },
+  {
+    "class_id": "91_It",
+    "subject": "ICT",
+    "year_group": 91,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "12E_Cm",
+    "subject": "Computing",
+    "year_group": 12,
+    "subject_code": "Cm"
+  },
+  {
+    "class_id": "8A4_It",
+    "subject": "ICT",
+    "year_group": 8,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "8A6_It",
+    "subject": "ICT",
+    "year_group": 8,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "11C_Cm",
+    "subject": "Computing",
+    "year_group": 11,
+    "subject_code": "Cm"
+  },
+  {
+    "class_id": "95_It",
+    "subject": "ICT",
+    "year_group": 95,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "9AGR_Hi",
+    "subject": "History",
+    "year_group": 9,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "9BND_Hi",
+    "subject": "History",
+    "year_group": 9,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "9BND_Rr",
+    "subject": "Registration",
+    "year_group": 9,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "9TNV_Hi",
+    "subject": "History",
+    "year_group": 9,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "9BND_Pc",
+    "subject": "PSHE",
+    "year_group": 9,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "9BLO_Hi",
+    "subject": "History",
+    "year_group": 9,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "9BNC_Rr",
+    "subject": "Registration",
+    "year_group": 9,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10B_Df",
+    "subject": "Design and Food",
+    "year_group": 10,
+    "subject_code": "Df"
+  },
+  {
+    "class_id": "11D_Df",
+    "subject": "Design and Food",
+    "year_group": 11,
+    "subject_code": "Df"
+  },
+  {
+    "class_id": "8A4_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "12C_Df",
+    "subject": "Design and Food",
+    "year_group": 12,
+    "subject_code": "Df"
+  },
+  {
+    "class_id": "9B4_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "8B5_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "9B5_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "9A5_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "11C_Df",
+    "subject": "Design and Food",
+    "year_group": 11,
+    "subject_code": "Df"
+  },
+  {
+    "class_id": "12A2_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "9BNC_Pc",
+    "subject": "PSHE",
+    "year_group": 9,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11D_Bs",
+    "subject": "Business Studies",
+    "year_group": 11,
+    "subject_code": "Bs"
+  },
+  {
+    "class_id": "10C_Bt",
+    "subject": "Business and Technology",
+    "year_group": 10,
+    "subject_code": "Bt"
+  },
+  {
+    "class_id": "12C_Ec",
+    "subject": "Economics",
+    "year_group": 12,
+    "subject_code": "Ec"
+  },
+  {
+    "class_id": "12B_Bd",
+    "subject": "Band",
+    "year_group": 12,
+    "subject_code": "Bd"
+  },
+  {
+    "class_id": "12E_Bd",
+    "subject": "Band",
+    "year_group": 12,
+    "subject_code": "Bd"
+  },
+  {
+    "class_id": "12B_Bz",
+    "subject": "Business",
+    "year_group": 12,
+    "subject_code": "Bz"
+  },
+  {
+    "class_id": "12E_Ec",
+    "subject": "Economics",
+    "year_group": 12,
+    "subject_code": "Ec"
+  },
+  {
+    "class_id": "8A8_Ma",
+    "subject": "Mathematics",
+    "year_group": 8,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "12KCL_Rr",
+    "subject": "Registration",
+    "year_group": 12,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10C_Ar",
+    "subject": "Art",
+    "year_group": 10,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "8RPA_Ar",
+    "subject": "Art",
+    "year_group": 8,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "11B_Ar",
+    "subject": "Art",
+    "year_group": 11,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "8PCO_Ar",
+    "subject": "Art",
+    "year_group": 8,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "12KCL_Pc",
+    "subject": "PSHE",
+    "year_group": 12,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "8CHA_Ar",
+    "subject": "Art",
+    "year_group": 8,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "9BDO_Ar",
+    "subject": "Art",
+    "year_group": 9,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "9SAL_Ar",
+    "subject": "Art",
+    "year_group": 9,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "10A1_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "12C2_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "10B_Dr",
+    "subject": "Drama",
+    "year_group": 10,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "11D_Dr",
+    "subject": "Drama",
+    "year_group": 11,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9A1_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9D1_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9A3_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "8SNW_Dr",
+    "subject": "Drama",
+    "year_group": 8,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "8RPA_Rr",
+    "subject": "Registration",
+    "year_group": 8,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10A4C_Bi",
+    "subject": "Biology",
+    "year_group": 10,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "11AS3_Bi",
+    "subject": "Biology",
+    "year_group": 11,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "8A3_Sc",
+    "subject": "Science",
+    "year_group": 8,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "11A3C_Ph",
+    "subject": "Physics",
+    "year_group": 11,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "12A_C",
+    "subject": "Chemistry",
+    "year_group": 12,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "10B2C_Bi",
+    "subject": "Biology",
+    "year_group": 10,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "9B2_Sc",
+    "subject": "Science",
+    "year_group": 9,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "11B4C_Bi",
+    "subject": "Biology",
+    "year_group": 11,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "8RPA_Pc",
+    "subject": "PSHE",
+    "year_group": 8,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "8B2_Sc",
+    "subject": "Science",
+    "year_group": 8,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "11C_S3",
+    "subject": "Science Triple",
+    "year_group": 11,
+    "subject_code": "S3"
+  },
+  {
+    "class_id": "8PCO_Rr",
+    "subject": "Registration",
+    "year_group": 8,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "12D_Ph",
+    "subject": "Physics",
+    "year_group": 12,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "11A4C_Ph",
+    "subject": "Physics",
+    "year_group": 11,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "8A2_Sc",
+    "subject": "Science",
+    "year_group": 8,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "9A1_Sc",
+    "subject": "Science",
+    "year_group": 9,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "10A4C_Ph",
+    "subject": "Physics",
+    "year_group": 10,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "9B4_Sc",
+    "subject": "Science",
+    "year_group": 9,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "8PCO_Pc",
+    "subject": "PSHE",
+    "year_group": 8,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11AS3_Ph",
+    "subject": "Physics",
+    "year_group": 11,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "11B4_Pe",
+    "subject": "PE",
+    "year_group": 11,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "8A4_Pe",
+    "subject": "PE",
+    "year_group": 8,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10B3_Pe",
+    "subject": "PE",
+    "year_group": 10,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10A3_Pe",
+    "subject": "PE",
+    "year_group": 10,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10C_Pg",
+    "subject": "Program",
+    "year_group": 10,
+    "subject_code": "Pg"
+  },
+  {
+    "class_id": "11A3_Pe",
+    "subject": "PE",
+    "year_group": 11,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "9B4_Pe",
+    "subject": "PE",
+    "year_group": 9,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10B5_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "11A3_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "10A2_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "11B4_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "11D_Tx",
+    "subject": "Textiles",
+    "year_group": 11,
+    "subject_code": "Tx"
+  },
+  {
+    "class_id": "8A5_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "11B_Bt",
+    "subject": "Business and Technology",
+    "year_group": 11,
+    "subject_code": "Bt"
+  },
+  {
+    "class_id": "10D_Bs",
+    "subject": "Business Studies",
+    "year_group": 10,
+    "subject_code": "Bs"
+  },
+  {
+    "class_id": "11GDO_Pc",
+    "subject": "PSHE",
+    "year_group": 11,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "9BDO_Rr",
+    "subject": "Registration",
+    "year_group": 9,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "9B1_Sp",
+    "subject": "Spanish",
+    "year_group": 9,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "8(4)_Sp",
+    "subject": "Spanish",
+    "year_group": 8,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "84_Sp",
+    "subject": "Spanish",
+    "year_group": 84,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "10A3_Sp",
+    "subject": "Spanish",
+    "year_group": 10,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "9BDO_Pc",
+    "subject": "PSHE",
+    "year_group": 9,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A2_Sp",
+    "subject": "Spanish",
+    "year_group": 11,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "82_Sp",
+    "subject": "Spanish",
+    "year_group": 82,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "11SFE_Rr",
+    "subject": "Registration",
+    "year_group": 11,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10C_Gp",
+    "subject": "Group",
+    "year_group": 10,
+    "subject_code": "Gp"
+  },
+  {
+    "class_id": "9A4_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "11B_Gp",
+    "subject": "Group",
+    "year_group": 11,
+    "subject_code": "Gp"
+  },
+  {
+    "class_id": "8B4_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "11SFE_Pc",
+    "subject": "PSHE",
+    "year_group": 11,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "12D_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "9B3_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "12B_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "12E_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "8TNW_Gg",
+    "subject": "Geography",
+    "year_group": 8,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "8A1_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "12C_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "8A2_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "10SFR_Rr",
+    "subject": "Registration",
+    "year_group": 10,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "8CSD_Mu",
+    "subject": "Music",
+    "year_group": 8,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "9A3_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "11B_Mu",
+    "subject": "Music",
+    "year_group": 11,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "9C1_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "8TNW_Mu",
+    "subject": "Music",
+    "year_group": 8,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "10D_Mu",
+    "subject": "Music",
+    "year_group": 10,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "9B3_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "10SFR_Pc",
+    "subject": "PSHE",
+    "year_group": 10,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "9A2_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "8RWI_Mu",
+    "subject": "Music",
+    "year_group": 8,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "8PCO_Mu",
+    "subject": "Music",
+    "year_group": 8,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "9B1_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "8RPA_Mu",
+    "subject": "Music",
+    "year_group": 8,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "9A1_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "9B2_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "9AGR_Rr",
+    "subject": "Registration",
+    "year_group": 9,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "11D1_Gg",
+    "subject": "Geography",
+    "year_group": 11,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "10C2_Gg",
+    "subject": "Geography",
+    "year_group": 10,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "9JRD_Gg",
+    "subject": "Geography",
+    "year_group": 9,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "11C_Gg",
+    "subject": "Geography",
+    "year_group": 11,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "8BWI_Gg",
+    "subject": "Geography",
+    "year_group": 8,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "9AGR_Pc",
+    "subject": "PSHE",
+    "year_group": 9,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10X_Gg",
+    "subject": "Geography",
+    "year_group": 10,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "9TNV_Gg",
+    "subject": "Geography",
+    "year_group": 9,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "12D2_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "9TNV_Rr",
+    "subject": "Registration",
+    "year_group": 9,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "92_It",
+    "subject": "ICT",
+    "year_group": 92,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "8A3_It",
+    "subject": "ICT",
+    "year_group": 8,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "8TNW_Rr",
+    "subject": "Registration",
+    "year_group": 8,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "98_It",
+    "subject": "ICT",
+    "year_group": 98,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "8A1_It",
+    "subject": "ICT",
+    "year_group": 8,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "8A5_It",
+    "subject": "ICT",
+    "year_group": 8,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "10B_Ar",
+    "subject": "Art",
+    "year_group": 10,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "11D_Ar",
+    "subject": "Art",
+    "year_group": 11,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "8TNW_Ar",
+    "subject": "Art",
+    "year_group": 8,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "11C_Ar",
+    "subject": "Art",
+    "year_group": 11,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "9TNV_Ar",
+    "subject": "Art",
+    "year_group": 9,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "9BLO_Ar",
+    "subject": "Art",
+    "year_group": 9,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "9JRD_Ar",
+    "subject": "Art",
+    "year_group": 9,
+    "subject_code": "Ar"
+  },
+  {
+    "class_id": "118_Ma",
+    "subject": "Mathematics",
+    "year_group": 118,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "107_Ma",
+    "subject": "Mathematics",
+    "year_group": 107,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "92_Ma",
+    "subject": "Mathematics",
+    "year_group": 92,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "8A2_Ma",
+    "subject": "Mathematics",
+    "year_group": 8,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "12HNP_Rr",
+    "subject": "Registration",
+    "year_group": 12,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "12D_Ge",
+    "subject": "German",
+    "year_group": 12,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "9C1_Ge",
+    "subject": "German",
+    "year_group": 9,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "8(2)_Ge",
+    "subject": "German",
+    "year_group": 8,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "82_Ge",
+    "subject": "German",
+    "year_group": 82,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "10A2_Fr",
+    "subject": "French",
+    "year_group": 10,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "12HNP_Pc",
+    "subject": "PSHE",
+    "year_group": 12,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A1_Fr",
+    "subject": "French",
+    "year_group": 11,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "12C_So",
+    "subject": "Sociology",
+    "year_group": 12,
+    "subject_code": "So"
+  },
+  {
+    "class_id": "10BS3_Re",
+    "subject": "Religious Education",
+    "year_group": 10,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "11A4C_Re",
+    "subject": "Religious Education",
+    "year_group": 11,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "11B3C_Re",
+    "subject": "Religious Education",
+    "year_group": 11,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "10A3C_Re",
+    "subject": "Religious Education",
+    "year_group": 10,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "10B4C_Re",
+    "subject": "Religious Education",
+    "year_group": 10,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "8PCO_Hi",
+    "subject": "History",
+    "year_group": 8,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "12B2_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "8CHA_Rr",
+    "subject": "Registration",
+    "year_group": 8,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "111_Ma",
+    "subject": "Mathematics",
+    "year_group": 111,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "105_Ma",
+    "subject": "Mathematics",
+    "year_group": 105,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "8A4_Ma",
+    "subject": "Mathematics",
+    "year_group": 8,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "12A_Mg",
+    "subject": "Mega Group",
+    "year_group": 12,
+    "subject_code": "Mg"
+  },
+  {
+    "class_id": "96_Ma",
+    "subject": "Mathematics",
+    "year_group": 96,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "8CHA_Pc",
+    "subject": "PSHE",
+    "year_group": 8,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10HNS_Rr",
+    "subject": "Registration",
+    "year_group": 10,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10BS3_C",
+    "subject": "Chemistry",
+    "year_group": 10,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "10A3C_C",
+    "subject": "Chemistry",
+    "year_group": 10,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "12D_C",
+    "subject": "Chemistry",
+    "year_group": 12,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "11B2C_C",
+    "subject": "Chemistry",
+    "year_group": 11,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "10D_S3",
+    "subject": "Science Triple",
+    "year_group": 10,
+    "subject_code": "S3"
+  },
+  {
+    "class_id": "9A3_Sc",
+    "subject": "Science",
+    "year_group": 9,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "8A1_Sc",
+    "subject": "Science",
+    "year_group": 8,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "10HNS_Pc",
+    "subject": "PSHE",
+    "year_group": 10,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11D_S3",
+    "subject": "Science Triple",
+    "year_group": 11,
+    "subject_code": "S3"
+  },
+  {
+    "class_id": "10B4C_Bi",
+    "subject": "Biology",
+    "year_group": 10,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "11A3C_Bi",
+    "subject": "Biology",
+    "year_group": 11,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "11BS3_Bi",
+    "subject": "Biology",
+    "year_group": 11,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "10BS3_Bi",
+    "subject": "Biology",
+    "year_group": 10,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "11B1_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "10A4_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "11A5_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "12E_Ms",
+    "subject": "Media Studies",
+    "year_group": 12,
+    "subject_code": "Ms"
+  },
+  {
+    "class_id": "10CC_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "112_Ma",
+    "subject": "Mathematics",
+    "year_group": 112,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "98_Ma",
+    "subject": "Mathematics",
+    "year_group": 98,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "103_Ma",
+    "subject": "Mathematics",
+    "year_group": 103,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "8A6_Ma",
+    "subject": "Mathematics",
+    "year_group": 8,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "12A_Ma",
+    "subject": "Mathematics",
+    "year_group": 12,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "11KJO_Rr",
+    "subject": "Registration",
+    "year_group": 11,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "11A2C_C",
+    "subject": "Chemistry",
+    "year_group": 11,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "10B3C_C",
+    "subject": "Chemistry",
+    "year_group": 10,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "10A2C_C",
+    "subject": "Chemistry",
+    "year_group": 10,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "8B1_Sc",
+    "subject": "Science",
+    "year_group": 8,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "11BS3_C",
+    "subject": "Chemistry",
+    "year_group": 11,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "11KJO_Pc",
+    "subject": "PSHE",
+    "year_group": 11,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A4C_C",
+    "subject": "Chemistry",
+    "year_group": 11,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "116_Ma",
+    "subject": "Mathematics",
+    "year_group": 116,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "95_Ma",
+    "subject": "Mathematics",
+    "year_group": 95,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "104_Ma",
+    "subject": "Mathematics",
+    "year_group": 104,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "8A1_Ma",
+    "subject": "Mathematics",
+    "year_group": 8,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "12A_Fm",
+    "subject": "Further Mathematics",
+    "year_group": 12,
+    "subject_code": "Fm"
+  },
+  {
+    "class_id": "12MLI_Rr",
+    "subject": "Registration",
+    "year_group": 12,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "9A1_Pe",
+    "subject": "PE",
+    "year_group": 9,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10C_Pb",
+    "subject": "Public",
+    "year_group": 10,
+    "subject_code": "Pb"
+  },
+  {
+    "class_id": "9B1_Pe",
+    "subject": "PE",
+    "year_group": 9,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "11B2_Pb",
+    "subject": "Public",
+    "year_group": 11,
+    "subject_code": "Pb"
+  },
+  {
+    "class_id": "11B1_Pe",
+    "subject": "PE",
+    "year_group": 11,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "8A1_Pe",
+    "subject": "PE",
+    "year_group": 8,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "12C_Ss",
+    "subject": "Social Studies",
+    "year_group": 12,
+    "subject_code": "Ss"
+  },
+  {
+    "class_id": "11A1_Pe",
+    "subject": "PE",
+    "year_group": 11,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "12MLI_Pc",
+    "subject": "PSHE",
+    "year_group": 12,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10B1_Pe",
+    "subject": "PE",
+    "year_group": 10,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "9BLO_Rr",
+    "subject": "Registration",
+    "year_group": 9,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10B_Bs",
+    "subject": "Business Studies",
+    "year_group": 10,
+    "subject_code": "Bs"
+  },
+  {
+    "class_id": "11C_Bt",
+    "subject": "Business and Technology",
+    "year_group": 11,
+    "subject_code": "Bt"
+  },
+  {
+    "class_id": "9BLO_Pc",
+    "subject": "PSHE",
+    "year_group": 9,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10KLO_Rr",
+    "subject": "Registration",
+    "year_group": 10,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "113_Ma",
+    "subject": "Mathematics",
+    "year_group": 113,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "91_Ma",
+    "subject": "Mathematics",
+    "year_group": 91,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "108_Ma",
+    "subject": "Mathematics",
+    "year_group": 108,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "8A7_Ma",
+    "subject": "Mathematics",
+    "year_group": 8,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "10KLO_Pc",
+    "subject": "PSHE",
+    "year_group": 10,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10MNV_Rr",
+    "subject": "Registration",
+    "year_group": 10,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "11D2_Gg",
+    "subject": "Geography",
+    "year_group": 11,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "10C1_Gg",
+    "subject": "Geography",
+    "year_group": 10,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "8RWI_Gg",
+    "subject": "Geography",
+    "year_group": 8,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "10MNV_Pc",
+    "subject": "PSHE",
+    "year_group": 10,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "9BDO_Gg",
+    "subject": "Geography",
+    "year_group": 9,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "9BND_Gg",
+    "subject": "Geography",
+    "year_group": 9,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "8CSD_Gg",
+    "subject": "Geography",
+    "year_group": 8,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "8B1_Pe",
+    "subject": "PE",
+    "year_group": 8,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "9B2_Pe",
+    "subject": "PE",
+    "year_group": 9,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "11B2_Pe",
+    "subject": "PE",
+    "year_group": 11,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "11B1_Pg",
+    "subject": "Program",
+    "year_group": 11,
+    "subject_code": "Pg"
+  },
+  {
+    "class_id": "10B2_Pe",
+    "subject": "PE",
+    "year_group": 10,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10A1_Pe",
+    "subject": "PE",
+    "year_group": 10,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "11A2_Pe",
+    "subject": "PE",
+    "year_group": 11,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10B4_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "11B3_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "11A4_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "10A_Ms",
+    "subject": "Media Studies",
+    "year_group": 10,
+    "subject_code": "Ms"
+  },
+  {
+    "class_id": "115_Ma",
+    "subject": "Mathematics",
+    "year_group": 115,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "94_Ma",
+    "subject": "Mathematics",
+    "year_group": 94,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "101_Ma",
+    "subject": "Mathematics",
+    "year_group": 101,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "12B_Ma",
+    "subject": "Mathematics",
+    "year_group": 12,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "8A3_Ma",
+    "subject": "Mathematics",
+    "year_group": 8,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "12JMC_Rr",
+    "subject": "Registration",
+    "year_group": 12,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10B1_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "12D_Ms",
+    "subject": "Media Studies",
+    "year_group": 12,
+    "subject_code": "Ms"
+  },
+  {
+    "class_id": "12JMC_Pc",
+    "subject": "PSHE",
+    "year_group": 12,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "8CHA_Hi",
+    "subject": "History",
+    "year_group": 8,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "11KMR_Pc",
+    "subject": "PSHE",
+    "year_group": 11,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "9A2_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9C2_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "8TNW_Dr",
+    "subject": "Drama",
+    "year_group": 8,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9B2_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9C1_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "10B3_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "10A3_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "12E_Gg",
+    "subject": "Geography",
+    "year_group": 12,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "9BNC_Gg",
+    "subject": "Geography",
+    "year_group": 9,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "12A_Gg",
+    "subject": "Geography",
+    "year_group": 12,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "13D2_Su",
+    "subject": "Supervised Study",
+    "year_group": 13,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "10D_Gg",
+    "subject": "Geography",
+    "year_group": 10,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "8RPA_Gg",
+    "subject": "Geography",
+    "year_group": 8,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "8PCO_Gg",
+    "subject": "Geography",
+    "year_group": 8,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "9AGR_Gg",
+    "subject": "Geography",
+    "year_group": 9,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "9D1_Cn",
+    "subject": "Catering",
+    "year_group": 9,
+    "subject_code": "Cn"
+  },
+  {
+    "class_id": "8B1_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "12D_Py",
+    "subject": "Psychology",
+    "year_group": 12,
+    "subject_code": "Py"
+  },
+  {
+    "class_id": "12B_Py",
+    "subject": "Psychology",
+    "year_group": 12,
+    "subject_code": "Py"
+  },
+  {
+    "class_id": "10A4C_Re",
+    "subject": "Religious Education",
+    "year_group": 10,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "12A_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "10B3C_Re",
+    "subject": "Religious Education",
+    "year_group": 10,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "11B4C_Re",
+    "subject": "Religious Education",
+    "year_group": 11,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "10B_Hi",
+    "subject": "History",
+    "year_group": 10,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "8TNW_Hi",
+    "subject": "History",
+    "year_group": 8,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "11B_Hi",
+    "subject": "History",
+    "year_group": 11,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "12B_Gv",
+    "subject": "Governors",
+    "year_group": 12,
+    "subject_code": "Gv"
+  },
+  {
+    "class_id": "10C_Hi",
+    "subject": "History",
+    "year_group": 10,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "11A3C_C",
+    "subject": "Chemistry",
+    "year_group": 11,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "10B2C_C",
+    "subject": "Chemistry",
+    "year_group": 10,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "11B2C_Ph",
+    "subject": "Physics",
+    "year_group": 11,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "9B1_Sc",
+    "subject": "Science",
+    "year_group": 9,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "10BS3_Ph",
+    "subject": "Physics",
+    "year_group": 10,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "81_Cn",
+    "subject": "Catering",
+    "year_group": 81,
+    "subject_code": "Cn"
+  },
+  {
+    "class_id": "10A_Cn",
+    "subject": "Catering",
+    "year_group": 10,
+    "subject_code": "Cn"
+  },
+  {
+    "class_id": "11A_Cn",
+    "subject": "Catering",
+    "year_group": 11,
+    "subject_code": "Cn"
+  },
+  {
+    "class_id": "8SNW_Mu",
+    "subject": "Music",
+    "year_group": 8,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "8BWI_Dr",
+    "subject": "Drama",
+    "year_group": 8,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "96_It",
+    "subject": "ICT",
+    "year_group": 96,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "94_It",
+    "subject": "ICT",
+    "year_group": 94,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "97_It",
+    "subject": "ICT",
+    "year_group": 97,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "11KRO_Rr",
+    "subject": "Registration",
+    "year_group": 11,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10B_Gg",
+    "subject": "Geography",
+    "year_group": 10,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "8SNW_Gg",
+    "subject": "Geography",
+    "year_group": 8,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "11B_Gg",
+    "subject": "Geography",
+    "year_group": 11,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "9BLO_Gg",
+    "subject": "Geography",
+    "year_group": 9,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "11KRO_Pc",
+    "subject": "PSHE",
+    "year_group": 11,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "9SAL_Gg",
+    "subject": "Geography",
+    "year_group": 9,
+    "subject_code": "Gg"
+  },
+  {
+    "class_id": "12E2_Su",
+    "subject": "Supervised Study",
+    "year_group": 12,
+    "subject_code": "Su"
+  },
+  {
+    "class_id": "12TRO_Rr",
+    "subject": "Registration",
+    "year_group": 12,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10A3C_Ph",
+    "subject": "Physics",
+    "year_group": 10,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "9A2_Sc",
+    "subject": "Science",
+    "year_group": 9,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "10A2C_Ph",
+    "subject": "Physics",
+    "year_group": 10,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "11B3C_Ph",
+    "subject": "Physics",
+    "year_group": 11,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "12TRO_Pc",
+    "subject": "PSHE",
+    "year_group": 12,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "12C_Ph",
+    "subject": "Physics",
+    "year_group": 12,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "10B3C_Ph",
+    "subject": "Physics",
+    "year_group": 10,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "9JRD_Rr",
+    "subject": "Registration",
+    "year_group": 9,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "117_Ma",
+    "subject": "Mathematics",
+    "year_group": 117,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "106_Ma",
+    "subject": "Mathematics",
+    "year_group": 106,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "8A5_Ma",
+    "subject": "Mathematics",
+    "year_group": 8,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "93_Ma",
+    "subject": "Mathematics",
+    "year_group": 93,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "9JRD_Pc",
+    "subject": "PSHE",
+    "year_group": 9,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "9A4_Pe",
+    "subject": "PE",
+    "year_group": 9,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "8B4_Pe",
+    "subject": "PE",
+    "year_group": 8,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10B4_Pe",
+    "subject": "PE",
+    "year_group": 10,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10A4_Pe",
+    "subject": "PE",
+    "year_group": 10,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "9B3_Pe",
+    "subject": "PE",
+    "year_group": 9,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "12B_Bi",
+    "subject": "Biology",
+    "year_group": 12,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "11D_Rm",
+    "subject": "Religious and Moral Education",
+    "year_group": 11,
+    "subject_code": "Rm"
+  },
+  {
+    "class_id": "9A1_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "9B1_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "10D_Rm",
+    "subject": "Religious and Moral Education",
+    "year_group": 10,
+    "subject_code": "Rm"
+  },
+  {
+    "class_id": "12D_Pd",
+    "subject": "Period",
+    "year_group": 12,
+    "subject_code": "Pd"
+  },
+  {
+    "class_id": "8A2_It",
+    "subject": "ICT",
+    "year_group": 8,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "8A7_It",
+    "subject": "ICT",
+    "year_group": 8,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "8A8_It",
+    "subject": "ICT",
+    "year_group": 8,
+    "subject_code": "It"
+  },
+  {
+    "class_id": "8SNW_Rr",
+    "subject": "Registration",
+    "year_group": 8,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "9A3_Pe",
+    "subject": "PE",
+    "year_group": 9,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "8B3_Pe",
+    "subject": "PE",
+    "year_group": 8,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "11B3_Pe",
+    "subject": "PE",
+    "year_group": 11,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "8A3_Pe",
+    "subject": "PE",
+    "year_group": 8,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "11A4_Pe",
+    "subject": "PE",
+    "year_group": 11,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "9A2_Pe",
+    "subject": "PE",
+    "year_group": 9,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "8B2_Pe",
+    "subject": "PE",
+    "year_group": 8,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "8A2_Pe",
+    "subject": "PE",
+    "year_group": 8,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "10A2_Pe",
+    "subject": "PE",
+    "year_group": 10,
+    "subject_code": "Pe"
+  },
+  {
+    "class_id": "12E_P*",
+    "subject": "Period",
+    "year_group": 12,
+    "subject_code": "P*"
+  },
+  {
+    "class_id": "11C_Rs",
+    "subject": "Religious Studies",
+    "year_group": 11,
+    "subject_code": "Rs"
+  },
+  {
+    "class_id": "10D_Rs",
+    "subject": "Religious Studies",
+    "year_group": 10,
+    "subject_code": "Rs"
+  },
+  {
+    "class_id": "11A3C_Re",
+    "subject": "Religious Education",
+    "year_group": 11,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "11B2C_Re",
+    "subject": "Religious Education",
+    "year_group": 11,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "10A2C_Re",
+    "subject": "Religious Education",
+    "year_group": 10,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "11A2C_Re",
+    "subject": "Religious Education",
+    "year_group": 11,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "11AS3_Re",
+    "subject": "Religious Education",
+    "year_group": 11,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "8CSD_Rr",
+    "subject": "Registration",
+    "year_group": 8,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10B_Rm",
+    "subject": "Religious and Moral Education",
+    "year_group": 10,
+    "subject_code": "Rm"
+  },
+  {
+    "class_id": "9A2_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "11B_Rm",
+    "subject": "Religious and Moral Education",
+    "year_group": 11,
+    "subject_code": "Rm"
+  },
+  {
+    "class_id": "8B2_Te",
+    "subject": "Technology",
+    "year_group": 8,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "8CSD_Pc",
+    "subject": "PSHE",
+    "year_group": 8,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10MTA_Rr",
+    "subject": "Registration",
+    "year_group": 10,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "11A2C_Ph",
+    "subject": "Physics",
+    "year_group": 11,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "10AS3_Ph",
+    "subject": "Physics",
+    "year_group": 10,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "10MTA_Pc",
+    "subject": "PSHE",
+    "year_group": 10,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10B2C_Ph",
+    "subject": "Physics",
+    "year_group": 10,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "11BS3_Ph",
+    "subject": "Physics",
+    "year_group": 11,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "8A1_Fr",
+    "subject": "French",
+    "year_group": 8,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "8B1_Fr",
+    "subject": "French",
+    "year_group": 8,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "9A2_Fr",
+    "subject": "French",
+    "year_group": 9,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "10A3B_Fr",
+    "subject": "French",
+    "year_group": 10,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "9TNV_Pc",
+    "subject": "PSHE",
+    "year_group": 9,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A1_En",
+    "subject": "English",
+    "year_group": 11,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "8TNW_Pc",
+    "subject": "PSHE",
+    "year_group": 8,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10D_En",
+    "subject": "English",
+    "year_group": 10,
+    "subject_code": "En"
+  },
+  {
+    "class_id": "10AS3_Re",
+    "subject": "Religious Education",
+    "year_group": 10,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "11BS3_Re",
+    "subject": "Religious Education",
+    "year_group": 11,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "10B2C_Re",
+    "subject": "Religious Education",
+    "year_group": 10,
+    "subject_code": "Re"
+  },
+  {
+    "class_id": "114_Ma",
+    "subject": "Mathematics",
+    "year_group": 114,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "97_Ma",
+    "subject": "Mathematics",
+    "year_group": 97,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "102_Ma",
+    "subject": "Mathematics",
+    "year_group": 102,
+    "subject_code": "Ma"
+  },
+  {
+    "class_id": "10A3C_Bi",
+    "subject": "Biology",
+    "year_group": 10,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "10B4C_Ph",
+    "subject": "Physics",
+    "year_group": 10,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "8B4_Sc",
+    "subject": "Science",
+    "year_group": 8,
+    "subject_code": "Sc"
+  },
+  {
+    "class_id": "11A2C_Bi",
+    "subject": "Biology",
+    "year_group": 11,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "11B4C_Ph",
+    "subject": "Physics",
+    "year_group": 11,
+    "subject_code": "Ph"
+  },
+  {
+    "class_id": "11B3C_Bi",
+    "subject": "Biology",
+    "year_group": 11,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "10B4C_C",
+    "subject": "Chemistry",
+    "year_group": 10,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "11AS3_C",
+    "subject": "Chemistry",
+    "year_group": 11,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "10AS3_C",
+    "subject": "Chemistry",
+    "year_group": 10,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "11B4C_C",
+    "subject": "Chemistry",
+    "year_group": 11,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "11RWH_Rr",
+    "subject": "Registration",
+    "year_group": 11,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "9C2_Ge",
+    "subject": "German",
+    "year_group": 9,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "8B2_Fr",
+    "subject": "French",
+    "year_group": 8,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "81_Ge",
+    "subject": "German",
+    "year_group": 81,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "10A1_Ge",
+    "subject": "German",
+    "year_group": 10,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "11RWH_Pc",
+    "subject": "PSHE",
+    "year_group": 11,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A1_Ge",
+    "subject": "German",
+    "year_group": 11,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "8RWI_Rr",
+    "subject": "Registration",
+    "year_group": 8,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "10C_Rm",
+    "subject": "Religious and Moral Education",
+    "year_group": 10,
+    "subject_code": "Rm"
+  },
+  {
+    "class_id": "9A3_Te",
+    "subject": "Technology",
+    "year_group": 9,
+    "subject_code": "Te"
+  },
+  {
+    "class_id": "11C_Rm",
+    "subject": "Religious and Moral Education",
+    "year_group": 11,
+    "subject_code": "Rm"
+  },
+  {
+    "class_id": "8RWI_Pc",
+    "subject": "PSHE",
+    "year_group": 8,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "10X_Rm",
+    "subject": "Religious and Moral Education",
+    "year_group": 10,
+    "subject_code": "Rm"
+  },
+  {
+    "class_id": "11D1_Hi",
+    "subject": "History",
+    "year_group": 11,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "9BDO_Hi",
+    "subject": "History",
+    "year_group": 9,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "8SNW_Hi",
+    "subject": "History",
+    "year_group": 8,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "12A_Hi",
+    "subject": "History",
+    "year_group": 12,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "9BNC_Hi",
+    "subject": "History",
+    "year_group": 9,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "9JRD_Hi",
+    "subject": "History",
+    "year_group": 9,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "8CSD_Hi",
+    "subject": "History",
+    "year_group": 8,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "12CWI_Rr",
+    "subject": "Registration",
+    "year_group": 12,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "9B2_Sp",
+    "subject": "Spanish",
+    "year_group": 9,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "81_Sp",
+    "subject": "Spanish",
+    "year_group": 81,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "8A2_Fr",
+    "subject": "French",
+    "year_group": 8,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "10A3A_Fr",
+    "subject": "French",
+    "year_group": 10,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "12CWI_Pc",
+    "subject": "PSHE",
+    "year_group": 12,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A3_Sp",
+    "subject": "Spanish",
+    "year_group": 11,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "9A1_Fr",
+    "subject": "French",
+    "year_group": 9,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "10A2C_Bi",
+    "subject": "Biology",
+    "year_group": 10,
+    "subject_code": "Bi"
+  },
+  {
+    "class_id": "10A4C_C",
+    "subject": "Chemistry",
+    "year_group": 10,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "11B3C_C",
+    "subject": "Chemistry",
+    "year_group": 11,
+    "subject_code": "C"
+  },
+  {
+    "class_id": "11D_Hi",
+    "subject": "History",
+    "year_group": 11,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "11A_Hi",
+    "subject": "History",
+    "year_group": 11,
+    "subject_code": "Hi"
+  },
+  {
+    "class_id": "12B_Fr",
+    "subject": "French",
+    "year_group": 12,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "9A3_Fr",
+    "subject": "French",
+    "year_group": 9,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "8(3)_Fr",
+    "subject": "French",
+    "year_group": 8,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "83_Fr",
+    "subject": "French",
+    "year_group": 83,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "10A1_Fr",
+    "subject": "French",
+    "year_group": 10,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "8SNW_Pc",
+    "subject": "PSHE",
+    "year_group": 8,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "11A2_Fr",
+    "subject": "French",
+    "year_group": 11,
+    "subject_code": "Fr"
+  },
+  {
+    "class_id": "8BWI_Rr",
+    "subject": "Registration",
+    "year_group": 8,
+    "subject_code": "Rr"
+  },
+  {
+    "class_id": "8BWI_Mu",
+    "subject": "Music",
+    "year_group": 8,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "10C_Dr",
+    "subject": "Drama",
+    "year_group": 10,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "8CHA_Mu",
+    "subject": "Music",
+    "year_group": 8,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "8CHA_Dr",
+    "subject": "Drama",
+    "year_group": 8,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9D1_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "8BWI_Pc",
+    "subject": "PSHE",
+    "year_group": 8,
+    "subject_code": "Pc"
+  },
+  {
+    "class_id": "8PCO_Dr",
+    "subject": "Drama",
+    "year_group": 8,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9B1_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "8RPA_Dr",
+    "subject": "Drama",
+    "year_group": 8,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "8CSD_Dr",
+    "subject": "Drama",
+    "year_group": 8,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "8RWI_Dr",
+    "subject": "Drama",
+    "year_group": 8,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9B3_Dr",
+    "subject": "Drama",
+    "year_group": 9,
+    "subject_code": "Dr"
+  },
+  {
+    "class_id": "9C2_Mu",
+    "subject": "Music",
+    "year_group": 9,
+    "subject_code": "Mu"
+  },
+  {
+    "class_id": "10A1_Sp",
+    "subject": "Spanish",
+    "year_group": 10,
+    "subject_code": "Sp"
+  },
+  {
+    "class_id": "11A2_Ge",
+    "subject": "German",
+    "year_group": 11,
+    "subject_code": "Ge"
+  },
+  {
+    "class_id": "10Chr_Is",
+    "subject": "Example Subject",
+    "year_group": null,
+    "subject_code": null
+  }
+]

@@ -1,0 +1,618 @@
+[
+    {
+        "teacher_id": "BAL",
+        "name": "BAL",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SAL",
+        "name": "SAL",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CAR",
+        "name": "CAR",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "PBA",
+        "name": "PBA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CBL",
+        "name": "CBL",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "DBL",
+        "name": "DBL",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "LBY",
+        "name": "LBY",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "TBA",
+        "name": "TBA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CBE",
+        "name": "CBE",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KBI",
+        "name": "KBI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CBD",
+        "name": "CBD",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KCL",
+        "name": "KCL",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CCO",
+        "name": "CCO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KCA",
+        "name": "KCA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SCL",
+        "name": "SCL",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "PCO",
+        "name": "PCO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "HCO",
+        "name": "HCO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KDE",
+        "name": "KDE",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "FDI",
+        "name": "FDI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "GDO",
+        "name": "GDO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "BDO",
+        "name": "BDO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SFE",
+        "name": "SFE",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SFR",
+        "name": "SFR",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "AGR",
+        "name": "AGR",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "DHA",
+        "name": "David Harris",
+        "department": null,
+        "email": "dha@abc.com",
+        "admin": true
+    },
+    {
+        "teacher_id": "THA",
+        "name": "THA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SHJ",
+        "name": "SHJ",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CHE",
+        "name": "CHE",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KHA",
+        "name": "KHA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CHA",
+        "name": "CHA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "JHU",
+        "name": "JHU",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CJO",
+        "name": "CJO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "LJO",
+        "name": "LJO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "AJO",
+        "name": "AJO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KJO",
+        "name": "KJO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "GLE",
+        "name": "GLE",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "MLI",
+        "name": "MLI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "BLO",
+        "name": "BLO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KLO",
+        "name": "KLO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "DMA",
+        "name": "DMA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "RMA",
+        "name": "RMA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SMC",
+        "name": "SMC",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CMC",
+        "name": "CMC",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "JMC",
+        "name": "JMC",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KMR",
+        "name": "KMR",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KMC",
+        "name": "KMC",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SMK",
+        "name": "SMK",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "AMC",
+        "name": "AMC",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "AMI",
+        "name": "AMI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "PMU",
+        "name": "PMU",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "JPE",
+        "name": "JPE",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "NPR",
+        "name": "NPR",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SPU",
+        "name": "SPU",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "JRA",
+        "name": "JRA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "MRT",
+        "name": "MRT",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KRO",
+        "name": "KRO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "TRO",
+        "name": "TRO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "KRA",
+        "name": "KRA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "JRD",
+        "name": "JRD",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "LRO",
+        "name": "LRO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "ESA",
+        "name": "ESA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SSI",
+        "name": "SSI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "PSL",
+        "name": "PSL",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "ESM",
+        "name": "ESM",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "NSP",
+        "name": "NSP",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "NST",
+        "name": "NST",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CSD",
+        "name": "CSD",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "MTA",
+        "name": "MTA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "RTL",
+        "name": "RTL",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "ATO",
+        "name": "ATO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "MTU",
+        "name": "MTU",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CTR",
+        "name": "CTR",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "NVY",
+        "name": "NVY",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "AVI",
+        "name": "AVI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "DWA",
+        "name": "DWA",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "NWE",
+        "name": "NWE",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SWE",
+        "name": "SWE",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "RWH",
+        "name": "RWH",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "RWI",
+        "name": "RWI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "AWI",
+        "name": "AWI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CWM",
+        "name": "CWM",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CWI",
+        "name": "CWI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "HWI",
+        "name": "HWI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SWO",
+        "name": "SWO",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "AWH",
+        "name": "AWH",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "BWI",
+        "name": "BWI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "SWI",
+        "name": "SWI",
+        "department": null,
+        "email": null,
+        "admin": false
+    },
+    {
+        "teacher_id": "CGR",
+        "name": "Chris Greene",
+        "department": "ICT",
+        "email": "cgr@abc.com",
+        "admin": false
+    }
+]
